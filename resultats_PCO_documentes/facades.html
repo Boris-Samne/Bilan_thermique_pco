@@ -1,0 +1,186 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>facades</title><style>body{font:15px Arial;color:#173047;margin:32px}h1,h2{color:#175d65}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #c9d6dc;padding:7px;text-align:left;vertical-align:top}th{background:#e6f1f2}tr:nth-child(even){background:#f5f8f9}.scroll{overflow-x:auto}</style><h1>PCO — facades</h1><p>Surfaces aériennes par façade. État initial sans extension ; projet après retrait de la jonction. Les murs enterrés sont traités séparément dans les déperditions. Les portes sont réparties au prorata de la surface non vitrée.</p><p>Pré-dimensionnement, hypothèses modifiables dans la cellule 2 du notebook. Non réglementaire.</p><h2>Comment lire les résultats</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>champ</th>
+      <th>unite</th>
+      <th>utilite</th>
+      <th>calcul</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>facade</td>
+      <td>—</td>
+      <td>Orientation ou zone</td>
+      <td>Identification</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>brute_initiale_m2</td>
+      <td>m²</td>
+      <td>Surface avant jonction</td>
+      <td>L×h ; rez-de-jardin : périmètre×h×part aérienne</td>
+      <td>Cellule 2 : L, l, hauteurs, frac_enterree</td>
+    </tr>
+    <tr>
+      <td>jonction_m2</td>
+      <td>m²</td>
+      <td>Surface commune non déperditive</td>
+      <td>largeur commune×hauteur commune×fraction</td>
+      <td>Cellule 2 : jonction_fraction, dimensions</td>
+    </tr>
+    <tr>
+      <td>brute_projet_m2</td>
+      <td>m²</td>
+      <td>Surface exposée finale</td>
+      <td>brute−jonction ; extension : périmètre×h</td>
+      <td>Cellule 2 : géométrie</td>
+    </tr>
+    <tr>
+      <td>vitrage_pct</td>
+      <td>%</td>
+      <td>Part vitrée de la façade exposée</td>
+      <td>fraction×100</td>
+      <td>Cellule 2 : taux_Nord/Sud/Ouest/Est, taux_vitre_jardin, taux_vitre_ext</td>
+    </tr>
+    <tr>
+      <td>vitrage_initial_m2</td>
+      <td>m²</td>
+      <td>Surface des fenêtres</td>
+      <td>brute×taux vitré</td>
+      <td>Cellule 2 : taux vitrés</td>
+    </tr>
+    <tr>
+      <td>portes_initial_m2</td>
+      <td>m²</td>
+      <td>Surface portes opaques</td>
+      <td>quote-part surface non vitrée</td>
+      <td>Cellule 2 : A_porte_exist, A_porte_ext</td>
+    </tr>
+    <tr>
+      <td>opaque_initial_m2</td>
+      <td>m²</td>
+      <td>Mur net à isoler</td>
+      <td>brute−vitrage−portes</td>
+      <td>Cellule 2 : géométrie, taux vitrés, portes</td>
+    </tr>
+    <tr>
+      <td>vitrage_projet_m2</td>
+      <td>m²</td>
+      <td>Surface des fenêtres</td>
+      <td>brute×taux vitré</td>
+      <td>Cellule 2 : taux vitrés</td>
+    </tr>
+    <tr>
+      <td>portes_projet_m2</td>
+      <td>m²</td>
+      <td>Surface portes opaques</td>
+      <td>quote-part surface non vitrée</td>
+      <td>Cellule 2 : A_porte_exist, A_porte_ext</td>
+    </tr>
+    <tr>
+      <td>opaque_projet_m2</td>
+      <td>m²</td>
+      <td>Mur net à isoler</td>
+      <td>brute−vitrage−portes</td>
+      <td>Cellule 2 : géométrie, taux vitrés, portes</td>
+    </tr>
+  </tbody>
+</table><h2>Résultats</h2><div class="scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>facade</th>
+      <th>brute_initiale_m2</th>
+      <th>jonction_m2</th>
+      <th>brute_projet_m2</th>
+      <th>vitrage_pct</th>
+      <th>vitrage_initial_m2</th>
+      <th>vitrage_projet_m2</th>
+      <th>portes_initial_m2</th>
+      <th>opaque_initial_m2</th>
+      <th>portes_projet_m2</th>
+      <th>opaque_projet_m2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nord</td>
+      <td>240.6611</td>
+      <td>0.0000</td>
+      <td>240.6611</td>
+      <td>23.0</td>
+      <td>55.3521</td>
+      <td>55.3521</td>
+      <td>2.5266</td>
+      <td>182.7825</td>
+      <td>2.9061</td>
+      <td>182.4030</td>
+    </tr>
+    <tr>
+      <td>Sud</td>
+      <td>240.6611</td>
+      <td>0.0000</td>
+      <td>240.6611</td>
+      <td>25.0</td>
+      <td>60.1653</td>
+      <td>60.1653</td>
+      <td>2.4609</td>
+      <td>178.0349</td>
+      <td>2.8306</td>
+      <td>177.6652</td>
+    </tr>
+    <tr>
+      <td>Ouest</td>
+      <td>87.0734</td>
+      <td>0.0000</td>
+      <td>87.0734</td>
+      <td>15.0</td>
+      <td>13.0610</td>
+      <td>13.0610</td>
+      <td>1.0091</td>
+      <td>73.0033</td>
+      <td>1.1607</td>
+      <td>72.8517</td>
+    </tr>
+    <tr>
+      <td>Est</td>
+      <td>87.0734</td>
+      <td>87.0734</td>
+      <td>0.0000</td>
+      <td>12.0</td>
+      <td>10.4488</td>
+      <td>0.0000</td>
+      <td>1.0447</td>
+      <td>75.5798</td>
+      <td>0.0000</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <td>Rez-de-jardin aérien</td>
+      <td>87.8904</td>
+      <td>0.0000</td>
+      <td>87.8904</td>
+      <td>20.0</td>
+      <td>17.5781</td>
+      <td>17.5781</td>
+      <td>0.9587</td>
+      <td>69.3536</td>
+      <td>1.1027</td>
+      <td>69.2096</td>
+    </tr>
+    <tr>
+      <td>Extension</td>
+      <td>0.0000</td>
+      <td>0.0000</td>
+      <td>173.9420</td>
+      <td>40.0</td>
+      <td>0.0000</td>
+      <td>69.5768</td>
+      <td>0.0000</td>
+      <td>0.0000</td>
+      <td>4.0000</td>
+      <td>100.3652</td>
+    </tr>
+  </tbody>
+</table></div></html>

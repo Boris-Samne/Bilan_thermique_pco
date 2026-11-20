@@ -1,0 +1,204 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>optimisation</title><style>body{font:15px Arial;color:#173047;margin:32px}h1,h2{color:#175d65}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #c9d6dc;padding:7px;text-align:left;vertical-align:top}th{background:#e6f1f2}tr:nth-child(even){background:#f5f8f9}.scroll{overflow-x:auto}</style><h1>PCO — optimisation</h1><p>Comparaison du projet complet double vitrage. Admissible si les deux U ≤ U_cible et le gain au pas suivant ≤ gain_min. Volume et masse des seuls murs aériens.</p><p>Pré-dimensionnement, hypothèses modifiables dans la cellule 2 du notebook. Non réglementaire.</p><h2>Comment lire les résultats</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>champ</th>
+      <th>unite</th>
+      <th>utilite</th>
+      <th>calcul</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>e_cm</td>
+      <td>cm</td>
+      <td>Épaisseur étudiée</td>
+      <td>e×100</td>
+      <td>Cellule 2 : e_min, e_max, pas</td>
+    </tr>
+    <tr>
+      <td>U_existant</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission mur béton</td>
+      <td>1/(Rsi+e_beton/λ_beton+e/λ_tc+Rse)</td>
+      <td>Cellule 2 : e_beton, lambda_beton, lambda_tc, Rsi, Rse</td>
+    </tr>
+    <tr>
+      <td>U_extension</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission mur ossature</td>
+      <td>Moyenne pondérée U bois et isolant</td>
+      <td>Cellule 2 : lambda_tc, fraction_bois, e_ossature, lambda_bois, e_osb, lambda_osb, Rsi, Rse</td>
+    </tr>
+    <tr>
+      <td>P_kW</td>
+      <td>kW</td>
+      <td>Puissance de pointe</td>
+      <td>ΣH×ΔT/1000</td>
+      <td>Cellule 2 : enveloppe, air, climat</td>
+    </tr>
+    <tr>
+      <td>gain_pas_suivant_pct</td>
+      <td>%</td>
+      <td>Gain marginal sur puissance totale</td>
+      <td>100×(P(e)−P(e+pas))/P(e)</td>
+      <td>Cellule 2 : pas</td>
+    </tr>
+    <tr>
+      <td>volume_m3</td>
+      <td>m³</td>
+      <td>Quantité isolant hors montants</td>
+      <td>S_exist×e+S_ext×(e−fraction_bois×min(e,e_ossature))</td>
+      <td>Cellule 2 : géométrie, fraction_bois, e_ossature</td>
+    </tr>
+    <tr>
+      <td>masse_kg</td>
+      <td>kg</td>
+      <td>Masse sèche théorique</td>
+      <td>volume×rho_tc</td>
+      <td>Cellule 2 : rho_tc</td>
+    </tr>
+    <tr>
+      <td>admissible</td>
+      <td>booléen</td>
+      <td>Respect des critères</td>
+      <td>U et gain sous seuils</td>
+      <td>Cellule 2 : U_cible, gain_min</td>
+    </tr>
+  </tbody>
+</table><h2>Résultats</h2><div class="scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>e_cm</th>
+      <th>U_existant</th>
+      <th>U_extension</th>
+      <th>P_kW</th>
+      <th>gain_pas_suivant_pct</th>
+      <th>volume_m3</th>
+      <th>masse_kg</th>
+      <th>admissible</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>5.0</td>
+      <td>1.2022</td>
+      <td>1.0762</td>
+      <td>42.8869</td>
+      <td>16.4928</td>
+      <td>29.3720</td>
+      <td>9369.6669</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>10.0</td>
+      <td>0.7176</td>
+      <td>0.6819</td>
+      <td>35.8137</td>
+      <td>8.4199</td>
+      <td>58.7440</td>
+      <td>18739.3338</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>15.0</td>
+      <td>0.5114</td>
+      <td>0.5115</td>
+      <td>32.7982</td>
+      <td>5.0954</td>
+      <td>88.1160</td>
+      <td>28109.0007</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>20.0</td>
+      <td>0.3973</td>
+      <td>0.4165</td>
+      <td>31.1270</td>
+      <td>3.5668</td>
+      <td>117.4880</td>
+      <td>37478.6676</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>25.0</td>
+      <td>0.3248</td>
+      <td>0.3367</td>
+      <td>30.0168</td>
+      <td>2.5467</td>
+      <td>147.6127</td>
+      <td>47088.4582</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>30.0</td>
+      <td>0.2747</td>
+      <td>0.2828</td>
+      <td>29.2523</td>
+      <td>1.9098</td>
+      <td>177.7375</td>
+      <td>56698.2488</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>35.0</td>
+      <td>0.2379</td>
+      <td>0.2438</td>
+      <td>28.6937</td>
+      <td>1.4853</td>
+      <td>207.8622</td>
+      <td>66308.0394</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>40.0</td>
+      <td>0.2099</td>
+      <td>0.2143</td>
+      <td>28.2675</td>
+      <td>1.1882</td>
+      <td>237.9869</td>
+      <td>75917.8300</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>45.0</td>
+      <td>0.1878</td>
+      <td>0.1912</td>
+      <td>27.9316</td>
+      <td>0.9721</td>
+      <td>268.1117</td>
+      <td>85527.6206</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>50.0</td>
+      <td>0.1698</td>
+      <td>0.1726</td>
+      <td>27.6601</td>
+      <td>0.8101</td>
+      <td>298.2364</td>
+      <td>95137.4112</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>55.0</td>
+      <td>0.1550</td>
+      <td>0.1573</td>
+      <td>27.4360</td>
+      <td>0.6854</td>
+      <td>328.3611</td>
+      <td>104747.2018</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>60.0</td>
+      <td>0.1426</td>
+      <td>0.1445</td>
+      <td>27.2479</td>
+      <td>0.5875</td>
+      <td>358.4859</td>
+      <td>114356.9924</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table></div></html>

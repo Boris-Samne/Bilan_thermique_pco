@@ -1,0 +1,708 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>hypotheses</title><style>body{font:15px Arial;color:#173047;margin:32px}h1,h2{color:#175d65}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #c9d6dc;padding:7px;text-align:left;vertical-align:top}th{background:#e6f1f2}tr:nth-child(even){background:#f5f8f9}.scroll{overflow-x:auto}</style><h1>PCO — hypotheses</h1><p>Registre des entrées et de leur provenance. Modifier la valeur dans le dictionnaire P.</p><p>Pré-dimensionnement, hypothèses modifiables dans la cellule 2 du notebook. Non réglementaire.</p><h2>Comment lire les résultats</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>champ</th>
+      <th>unite</th>
+      <th>utilite</th>
+      <th>calcul</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>parametre</td>
+      <td>—</td>
+      <td>Nom Python</td>
+      <td>Clé de P</td>
+      <td>Cellule 2 : P</td>
+    </tr>
+    <tr>
+      <td>valeur</td>
+      <td>voir unité</td>
+      <td>Valeur utilisée</td>
+      <td>Entrée</td>
+      <td>Cellule 2 : P</td>
+    </tr>
+    <tr>
+      <td>unite</td>
+      <td>—</td>
+      <td>Unité physique</td>
+      <td>Définition</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>role</td>
+      <td>—</td>
+      <td>Utilité de l’entrée</td>
+      <td>Définition</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>statut</td>
+      <td>—</td>
+      <td>Source ou hypothèse</td>
+      <td>Définition</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>modifier</td>
+      <td>—</td>
+      <td>Emplacement</td>
+      <td>Référence au code</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+  </tbody>
+</table><h2>Résultats</h2><div class="scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>parametre</th>
+      <th>valeur</th>
+      <th>unite</th>
+      <th>role</th>
+      <th>statut</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>L</td>
+      <td>32.6230</td>
+      <td>m</td>
+      <td>Longueur extérieure existant</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["L"]</td>
+    </tr>
+    <tr>
+      <td>l</td>
+      <td>11.8033</td>
+      <td>m</td>
+      <td>Largeur extérieure existant</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["l"]</td>
+    </tr>
+    <tr>
+      <td>A_r1</td>
+      <td>393.0798</td>
+      <td>m²</td>
+      <td>Surface brute R+1</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["A_r1"]</td>
+    </tr>
+    <tr>
+      <td>A_jardin</td>
+      <td>432.5853</td>
+      <td>m²</td>
+      <td>Surface brute rez-de-jardin chauffé</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["A_jardin"]</td>
+    </tr>
+    <tr>
+      <td>h_j</td>
+      <td>2.6230</td>
+      <td>m</td>
+      <td>Hauteur brute rez-de-jardin</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["h_j"]</td>
+    </tr>
+    <tr>
+      <td>h_rdc</td>
+      <td>3.6066</td>
+      <td>m</td>
+      <td>Hauteur brute RDC</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["h_rdc"]</td>
+    </tr>
+    <tr>
+      <td>h_r1</td>
+      <td>3.7705</td>
+      <td>m</td>
+      <td>Hauteur brute R+1</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["h_r1"]</td>
+    </tr>
+    <tr>
+      <td>largeur_ext</td>
+      <td>11.9672</td>
+      <td>m</td>
+      <td>Largeur extension / diamètre transversal</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["largeur_ext"]</td>
+    </tr>
+    <tr>
+      <td>droite_ext</td>
+      <td>2.1311</td>
+      <td>m</td>
+      <td>Longueur rectangulaire extension</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["droite_ext"]</td>
+    </tr>
+    <tr>
+      <td>a_ext</td>
+      <td>6.3115</td>
+      <td>m</td>
+      <td>Demi-axe longitudinal de la partie courbe</td>
+      <td>Métré graphique</td>
+      <td>Cellule 2 : P["a_ext"]</td>
+    </tr>
+    <tr>
+      <td>h_ext</td>
+      <td>7.3770</td>
+      <td>m</td>
+      <td>Hauteur extérieure extension (2 niveaux)</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["h_ext"]</td>
+    </tr>
+    <tr>
+      <td>n_ext</td>
+      <td>2.0000</td>
+      <td>niveau</td>
+      <td>Nombre de niveaux chauffés extension</td>
+      <td>Projet</td>
+      <td>Cellule 2 : P["n_ext"]</td>
+    </tr>
+    <tr>
+      <td>retrait_j</td>
+      <td>3.4426</td>
+      <td>m</td>
+      <td>Correction périmètre rez-de-jardin</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["retrait_j"]</td>
+    </tr>
+    <tr>
+      <td>jonction_fraction</td>
+      <td>1.0000</td>
+      <td>fraction</td>
+      <td>Part de la largeur commune en contact thermique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["jonction_fraction"]</td>
+    </tr>
+    <tr>
+      <td>taux_Nord</td>
+      <td>0.2300</td>
+      <td>fraction</td>
+      <td>Part vitrée Nord</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["taux_Nord"]</td>
+    </tr>
+    <tr>
+      <td>taux_Sud</td>
+      <td>0.2500</td>
+      <td>fraction</td>
+      <td>Part vitrée Sud</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["taux_Sud"]</td>
+    </tr>
+    <tr>
+      <td>taux_Ouest</td>
+      <td>0.1500</td>
+      <td>fraction</td>
+      <td>Part vitrée Ouest</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["taux_Ouest"]</td>
+    </tr>
+    <tr>
+      <td>taux_Est</td>
+      <td>0.1200</td>
+      <td>fraction</td>
+      <td>Part vitrée Est</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["taux_Est"]</td>
+    </tr>
+    <tr>
+      <td>frac_enterree</td>
+      <td>0.6500</td>
+      <td>fraction</td>
+      <td>Part enterrée des murs du rez-de-jardin</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["frac_enterree"]</td>
+    </tr>
+    <tr>
+      <td>taux_vitre_jardin</td>
+      <td>0.2000</td>
+      <td>fraction</td>
+      <td>Part vitrée des murs aériens du rez-de-jardin</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["taux_vitre_jardin"]</td>
+    </tr>
+    <tr>
+      <td>taux_vitre_ext</td>
+      <td>0.4000</td>
+      <td>fraction</td>
+      <td>Part vitrée extension</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["taux_vitre_ext"]</td>
+    </tr>
+    <tr>
+      <td>A_porte_exist</td>
+      <td>8.0000</td>
+      <td>m²</td>
+      <td>Surface portes opaques existant</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["A_porte_exist"]</td>
+    </tr>
+    <tr>
+      <td>A_porte_ext</td>
+      <td>4.0000</td>
+      <td>m²</td>
+      <td>Surface portes opaques extension</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["A_porte_ext"]</td>
+    </tr>
+    <tr>
+      <td>ratio_surface_utile</td>
+      <td>0.9000</td>
+      <td>fraction</td>
+      <td>Surface intérieure estimée / brute</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["ratio_surface_utile"]</td>
+    </tr>
+    <tr>
+      <td>h_libre</td>
+      <td>2.7000</td>
+      <td>m</td>
+      <td>Hauteur libre moyenne</td>
+      <td>ACV p.4</td>
+      <td>Cellule 2 : P["h_libre"]</td>
+    </tr>
+    <tr>
+      <td>e_beton</td>
+      <td>0.2000</td>
+      <td>m</td>
+      <td>Épaisseur béton existant</td>
+      <td>Décision utilisateur</td>
+      <td>Cellule 2 : P["e_beton"]</td>
+    </tr>
+    <tr>
+      <td>lambda_beton</td>
+      <td>2.0000</td>
+      <td>W/(m·K)</td>
+      <td>Conductivité béton</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["lambda_beton"]</td>
+    </tr>
+    <tr>
+      <td>lambda_tc</td>
+      <td>0.0890</td>
+      <td>W/(m·K)</td>
+      <td>Conductivité terre-chanvre sec ; à mesurer</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["lambda_tc"]</td>
+    </tr>
+    <tr>
+      <td>rho_tc</td>
+      <td>319.0000</td>
+      <td>kg/m³</td>
+      <td>Masse volumique sèche ; plage ACV 250–500</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["rho_tc"]</td>
+    </tr>
+    <tr>
+      <td>Rsi</td>
+      <td>0.1300</td>
+      <td>m²·K/W</td>
+      <td>Résistance superficielle intérieure mur</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["Rsi"]</td>
+    </tr>
+    <tr>
+      <td>Rse</td>
+      <td>0.0400</td>
+      <td>m²·K/W</td>
+      <td>Résistance superficielle extérieure mur</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["Rse"]</td>
+    </tr>
+    <tr>
+      <td>lambda_bois</td>
+      <td>0.1300</td>
+      <td>W/(m·K)</td>
+      <td>Conductivité montants bois</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["lambda_bois"]</td>
+    </tr>
+    <tr>
+      <td>e_ossature</td>
+      <td>0.2000</td>
+      <td>m</td>
+      <td>Profondeur montants</td>
+      <td>Planche p.1</td>
+      <td>Cellule 2 : P["e_ossature"]</td>
+    </tr>
+    <tr>
+      <td>fraction_bois</td>
+      <td>0.1500</td>
+      <td>fraction</td>
+      <td>Part surfacique montants</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["fraction_bois"]</td>
+    </tr>
+    <tr>
+      <td>lambda_osb</td>
+      <td>0.1300</td>
+      <td>W/(m·K)</td>
+      <td>Conductivité OSB</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["lambda_osb"]</td>
+    </tr>
+    <tr>
+      <td>e_osb</td>
+      <td>0.0160</td>
+      <td>m</td>
+      <td>Épaisseur OSB</td>
+      <td>Planche p.1</td>
+      <td>Cellule 2 : P["e_osb"]</td>
+    </tr>
+    <tr>
+      <td>U_simple</td>
+      <td>5.7000</td>
+      <td>W/(m²·K)</td>
+      <td>Uw fenêtre simple vitrage existante, estimé</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_simple"]</td>
+    </tr>
+    <tr>
+      <td>U_double</td>
+      <td>1.4000</td>
+      <td>W/(m²·K)</td>
+      <td>Uw fenêtre double vitrage projet, estimé</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_double"]</td>
+    </tr>
+    <tr>
+      <td>U_porte</td>
+      <td>2.0000</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission portes opaques</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_porte"]</td>
+    </tr>
+    <tr>
+      <td>U_toit_initial</td>
+      <td>2.5000</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission toiture initiale</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_toit_initial"]</td>
+    </tr>
+    <tr>
+      <td>U_toit_projet</td>
+      <td>0.1800</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission toiture rénovée/extension</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_toit_projet"]</td>
+    </tr>
+    <tr>
+      <td>U_sol_initial</td>
+      <td>1.2000</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission équivalente plancher bas initial</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_sol_initial"]</td>
+    </tr>
+    <tr>
+      <td>U_sol_projet</td>
+      <td>0.3500</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission équivalente plancher bas projet</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_sol_projet"]</td>
+    </tr>
+    <tr>
+      <td>U_mur_enterre_initial</td>
+      <td>1.5000</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission équivalente mur enterré initial</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_mur_enterre_initial"]</td>
+    </tr>
+    <tr>
+      <td>U_mur_enterre_projet</td>
+      <td>0.4000</td>
+      <td>W/(m²·K)</td>
+      <td>Transmission équivalente mur enterré rénové</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_mur_enterre_projet"]</td>
+    </tr>
+    <tr>
+      <td>T_int</td>
+      <td>20.0000</td>
+      <td>°C</td>
+      <td>Consigne intérieure</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["T_int"]</td>
+    </tr>
+    <tr>
+      <td>T_ext_base</td>
+      <td>-5.0000</td>
+      <td>°C</td>
+      <td>Température extérieure de pointe</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["T_ext_base"]</td>
+    </tr>
+    <tr>
+      <td>T_sol</td>
+      <td>12.0000</td>
+      <td>°C</td>
+      <td>Température équivalente du sol</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["T_sol"]</td>
+    </tr>
+    <tr>
+      <td>n_infil_initial</td>
+      <td>0.5000</td>
+      <td>vol/h</td>
+      <td>Infiltrations initiales</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["n_infil_initial"]</td>
+    </tr>
+    <tr>
+      <td>n_infil_projet</td>
+      <td>0.2000</td>
+      <td>vol/h</td>
+      <td>Infiltrations après travaux</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["n_infil_projet"]</td>
+    </tr>
+    <tr>
+      <td>n_vent_initial</td>
+      <td>0.7000</td>
+      <td>vol/h</td>
+      <td>Renouvellement d’air initial</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["n_vent_initial"]</td>
+    </tr>
+    <tr>
+      <td>n_vent_projet</td>
+      <td>0.7000</td>
+      <td>vol/h</td>
+      <td>Renouvellement d’air projet</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["n_vent_projet"]</td>
+    </tr>
+    <tr>
+      <td>eta</td>
+      <td>0.7500</td>
+      <td>fraction</td>
+      <td>Rendement récupération double flux</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["eta"]</td>
+    </tr>
+    <tr>
+      <td>capacite_air</td>
+      <td>0.3400</td>
+      <td>Wh/(m³·K)</td>
+      <td>Capacité thermique volumique approximative air</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["capacite_air"]</td>
+    </tr>
+    <tr>
+      <td>psi_initial</td>
+      <td>0.6000</td>
+      <td>W/(m·K)</td>
+      <td>Ponts thermiques linéiques forfait initial</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["psi_initial"]</td>
+    </tr>
+    <tr>
+      <td>psi_projet</td>
+      <td>0.2000</td>
+      <td>W/(m·K)</td>
+      <td>Ponts thermiques linéiques forfait projet</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["psi_projet"]</td>
+    </tr>
+    <tr>
+      <td>lignes_ponts_exist</td>
+      <td>4.0000</td>
+      <td>nombre</td>
+      <td>Multiplicateur forfaitaire du périmètre existant</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["lignes_ponts_exist"]</td>
+    </tr>
+    <tr>
+      <td>lignes_ponts_ext</td>
+      <td>3.0000</td>
+      <td>nombre</td>
+      <td>Multiplicateur forfaitaire du périmètre extension</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["lignes_ponts_ext"]</td>
+    </tr>
+    <tr>
+      <td>e_reference</td>
+      <td>0.1500</td>
+      <td>m</td>
+      <td>Épaisseur de référence ACV</td>
+      <td>ACV p.6</td>
+      <td>Cellule 2 : P["e_reference"]</td>
+    </tr>
+    <tr>
+      <td>e_min</td>
+      <td>0.0500</td>
+      <td>m</td>
+      <td>Épaisseur minimale testée</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["e_min"]</td>
+    </tr>
+    <tr>
+      <td>e_max</td>
+      <td>0.6000</td>
+      <td>m</td>
+      <td>Épaisseur maximale testée</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["e_max"]</td>
+    </tr>
+    <tr>
+      <td>pas</td>
+      <td>0.0500</td>
+      <td>m</td>
+      <td>Incrément entre épaisseurs</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["pas"]</td>
+    </tr>
+    <tr>
+      <td>U_cible</td>
+      <td>0.2500</td>
+      <td>W/(m²·K)</td>
+      <td>Objectif conventionnel pour les deux murs</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["U_cible"]</td>
+    </tr>
+    <tr>
+      <td>gain_min</td>
+      <td>0.0200</td>
+      <td>fraction</td>
+      <td>Gain marginal maximal pour retenir un compromis</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["gain_min"]</td>
+    </tr>
+    <tr>
+      <td>N</td>
+      <td>168.0000</td>
+      <td>h</td>
+      <td>Durée de la semaine synthétique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["N"]</td>
+    </tr>
+    <tr>
+      <td>T_moy</td>
+      <td>5.0000</td>
+      <td>°C</td>
+      <td>Température moyenne synthétique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["T_moy"]</td>
+    </tr>
+    <tr>
+      <td>T_amp</td>
+      <td>5.0000</td>
+      <td>K</td>
+      <td>Amplitude météo synthétique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["T_amp"]</td>
+    </tr>
+    <tr>
+      <td>I_max</td>
+      <td>120.0000</td>
+      <td>W/m²</td>
+      <td>Irradiance moyenne maximale synthétique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["I_max"]</td>
+    </tr>
+    <tr>
+      <td>personnes_exist</td>
+      <td>80.0000</td>
+      <td>personnes</td>
+      <td>Occupation existant non déterminée</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["personnes_exist"]</td>
+    </tr>
+    <tr>
+      <td>personnes_ext</td>
+      <td>20.0000</td>
+      <td>personnes</td>
+      <td>Occupation extension non déterminée</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["personnes_ext"]</td>
+    </tr>
+    <tr>
+      <td>W_personne</td>
+      <td>75.0000</td>
+      <td>W/personne</td>
+      <td>Apport sensible par personne</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["W_personne"]</td>
+    </tr>
+    <tr>
+      <td>W_LED_m2</td>
+      <td>5.0000</td>
+      <td>W/m²</td>
+      <td>Apports éclairage LED</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["W_LED_m2"]</td>
+    </tr>
+    <tr>
+      <td>W_equip_m2</td>
+      <td>3.0000</td>
+      <td>W/m²</td>
+      <td>Apports équipements</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["W_equip_m2"]</td>
+    </tr>
+    <tr>
+      <td>g_simple</td>
+      <td>0.7500</td>
+      <td>fraction</td>
+      <td>Facteur solaire simple vitrage</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["g_simple"]</td>
+    </tr>
+    <tr>
+      <td>g_double</td>
+      <td>0.5500</td>
+      <td>fraction</td>
+      <td>Facteur solaire double vitrage</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["g_double"]</td>
+    </tr>
+    <tr>
+      <td>facteur_ombrage</td>
+      <td>0.7000</td>
+      <td>fraction</td>
+      <td>Transmission après ombrage</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["facteur_ombrage"]</td>
+    </tr>
+    <tr>
+      <td>C_exist_m2</td>
+      <td>165000.0000</td>
+      <td>J/(m²·K)</td>
+      <td>Capacité thermique effective existant</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["C_exist_m2"]</td>
+    </tr>
+    <tr>
+      <td>C_ext_m2</td>
+      <td>90000.0000</td>
+      <td>J/(m²·K)</td>
+      <td>Capacité thermique effective extension</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["C_ext_m2"]</td>
+    </tr>
+    <tr>
+      <td>heure_ouverture</td>
+      <td>9.0000</td>
+      <td>h</td>
+      <td>Début occupation synthétique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["heure_ouverture"]</td>
+    </tr>
+    <tr>
+      <td>heure_fermeture</td>
+      <td>19.0000</td>
+      <td>h</td>
+      <td>Fin occupation synthétique</td>
+      <td>Hypothèse modifiable</td>
+      <td>Cellule 2 : P["heure_fermeture"]</td>
+    </tr>
+  </tbody>
+</table></div></html>

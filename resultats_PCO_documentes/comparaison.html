@@ -1,0 +1,121 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>comparaison</title><style>body{font:15px Arial;color:#173047;margin:32px}h1,h2{color:#175d65}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #c9d6dc;padding:7px;text-align:left;vertical-align:top}th{background:#e6f1f2}tr:nth-child(even){background:#f5f8f9}.scroll{overflow-x:auto}</style><h1>PCO — comparaison</h1><p>Puissance utile de pointe sans apports gratuits. Les scénarios rénovés incluent aussi toiture, plancher, ventilation et ponts thermiques ; ce n’est pas l’effet des murs seuls.</p><p>Pré-dimensionnement, hypothèses modifiables dans la cellule 2 du notebook. Non réglementaire.</p><h2>Comment lire les résultats</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>champ</th>
+      <th>unite</th>
+      <th>utilite</th>
+      <th>calcul</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>scenario</td>
+      <td>—</td>
+      <td>Cas étudié</td>
+      <td>Configuration</td>
+      <td>Cellule 2 : e_reference ; configurations dans comparer_scenarios (cellule 4)</td>
+    </tr>
+    <tr>
+      <td>epaisseur_cm</td>
+      <td>cm</td>
+      <td>Épaisseur de terre-chanvre</td>
+      <td>e×100</td>
+      <td>Cellule 2 : e_reference</td>
+    </tr>
+    <tr>
+      <td>extension</td>
+      <td>booléen</td>
+      <td>Extension présente</td>
+      <td>Configuration</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>vitrage_existant</td>
+      <td>—</td>
+      <td>Type vitrage existant</td>
+      <td>Configuration</td>
+      <td>Cellule 2 : U_simple, U_double</td>
+    </tr>
+    <tr>
+      <td>P_kW</td>
+      <td>kW</td>
+      <td>Puissance de chauffage utile</td>
+      <td>ΣH×ΔT/1000</td>
+      <td>Cellule 2 : T_int, T_ext_base, T_sol et enveloppe</td>
+    </tr>
+    <tr>
+      <td>H_air_W_K</td>
+      <td>W/K</td>
+      <td>Pertes par degré vers air</td>
+      <td>ΣH air</td>
+      <td>Cellule 2 : U, surfaces, ventilation, ponts</td>
+    </tr>
+    <tr>
+      <td>H_sol_W_K</td>
+      <td>W/K</td>
+      <td>Pertes par degré vers sol</td>
+      <td>ΣH sol</td>
+      <td>Cellule 2 : U_sol et U_mur_enterre</td>
+    </tr>
+  </tbody>
+</table><h2>Résultats</h2><div class="scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>scenario</th>
+      <th>epaisseur_cm</th>
+      <th>extension</th>
+      <th>vitrage_existant</th>
+      <th>P_kW</th>
+      <th>H_air_W_K</th>
+      <th>H_sol_W_K</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Initial</td>
+      <td>0.0</td>
+      <td>False</td>
+      <td>Simple</td>
+      <td>142.3237</td>
+      <td>5448.4880</td>
+      <td>763.9398</td>
+    </tr>
+    <tr>
+      <td>Réhabilité simple</td>
+      <td>15.0</td>
+      <td>False</td>
+      <td>Simple</td>
+      <td>44.7730</td>
+      <td>1721.5766</td>
+      <td>216.6948</td>
+    </tr>
+    <tr>
+      <td>Réhabilité double</td>
+      <td>15.0</td>
+      <td>False</td>
+      <td>Double</td>
+      <td>27.9379</td>
+      <td>1048.1742</td>
+      <td>216.6948</td>
+    </tr>
+    <tr>
+      <td>Projet complet simple conservé</td>
+      <td>15.0</td>
+      <td>True</td>
+      <td>Simple</td>
+      <td>48.5100</td>
+      <td>1861.5569</td>
+      <td>246.3838</td>
+    </tr>
+    <tr>
+      <td>Projet complet double</td>
+      <td>15.0</td>
+      <td>True</td>
+      <td>Double</td>
+      <td>32.7982</td>
+      <td>1233.0843</td>
+      <td>246.3838</td>
+    </tr>
+  </tbody>
+</table></div></html>

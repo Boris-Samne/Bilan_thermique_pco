@@ -1,0 +1,164 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>metre</title><style>body{font:15px Arial;color:#173047;margin:32px}h1,h2{color:#175d65}table{border-collapse:collapse;width:100%;margin:12px 0 24px}td,th{border:1px solid #c9d6dc;padding:7px;text-align:left;vertical-align:top}th{background:#e6f1f2}tr:nth-child(even){background:#f5f8f9}.scroll{overflow-x:auto}</style><h1>PCO — metre</h1><p>Surfaces brutes et volumes estimés d’après la planche ; utiles au calcul des UA et de la ventilation.</p><p>Pré-dimensionnement, hypothèses modifiables dans la cellule 2 du notebook. Non réglementaire.</p><h2>Comment lire les résultats</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>champ</th>
+      <th>unite</th>
+      <th>utilite</th>
+      <th>calcul</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>indicateur</td>
+      <td>—</td>
+      <td>Nom de la grandeur</td>
+      <td>Nom du calcul</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>valeur</td>
+      <td>voir unité</td>
+      <td>Résultat géométrique</td>
+      <td>Voir colonne calcul</td>
+      <td>Cellule 2 : géométrie A</td>
+    </tr>
+    <tr>
+      <td>unite</td>
+      <td>—</td>
+      <td>Unité de la valeur</td>
+      <td>Définition</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>utilite</td>
+      <td>—</td>
+      <td>Usage dans le bilan</td>
+      <td>Description</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>calcul</td>
+      <td>—</td>
+      <td>Formule de la ligne</td>
+      <td>Voir ligne</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+    <tr>
+      <td>modifier</td>
+      <td>—</td>
+      <td>Paramètres concernés</td>
+      <td>Voir ligne</td>
+      <td>Résultat calculé, ne pas modifier directement</td>
+    </tr>
+  </tbody>
+</table><h2>Résultats</h2><div class="scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>indicateur</th>
+      <th>valeur</th>
+      <th>unite</th>
+      <th>utilite</th>
+      <th>calcul</th>
+      <th>modifier</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A_rdc</td>
+      <td>385.0578</td>
+      <td>m²</td>
+      <td>Emprise RDC</td>
+      <td>L × l</td>
+      <td>Cellule 2 : L, l</td>
+    </tr>
+    <tr>
+      <td>A_r1</td>
+      <td>393.0798</td>
+      <td>m²</td>
+      <td>Surface étage</td>
+      <td>Valeur relevée</td>
+      <td>Cellule 2 : A_r1</td>
+    </tr>
+    <tr>
+      <td>A_jardin</td>
+      <td>432.5853</td>
+      <td>m²</td>
+      <td>Surface rez-de-jardin</td>
+      <td>Valeur relevée</td>
+      <td>Cellule 2 : A_jardin</td>
+    </tr>
+    <tr>
+      <td>A_exist</td>
+      <td>1210.7229</td>
+      <td>m²</td>
+      <td>Surface totale brute</td>
+      <td>Somme des 3 niveaux</td>
+      <td>Cellule 2 : L, l, A_r1, A_jardin</td>
+    </tr>
+    <tr>
+      <td>h_ex</td>
+      <td>7.3770</td>
+      <td>m</td>
+      <td>Hauteur des 2 niveaux aériens</td>
+      <td>h_rdc + h_r1</td>
+      <td>Cellule 2 : h_rdc, h_r1</td>
+    </tr>
+    <tr>
+      <td>A_ext</td>
+      <td>84.8256</td>
+      <td>m²</td>
+      <td>Emprise extension</td>
+      <td>droite × largeur + πab/2</td>
+      <td>Cellule 2 : droite_ext, largeur_ext, a_ext</td>
+    </tr>
+    <tr>
+      <td>P_ext</td>
+      <td>23.5788</td>
+      <td>m</td>
+      <td>Périmètre exposé extension</td>
+      <td>2 × droite + demi-périmètre ellipse</td>
+      <td>Cellule 2 : droite_ext, largeur_ext, a_ext</td>
+    </tr>
+    <tr>
+      <td>A_ext_total</td>
+      <td>169.6513</td>
+      <td>m²</td>
+      <td>Surface extension tous niveaux</td>
+      <td>A_ext × n_ext</td>
+      <td>Cellule 2 : n_ext et géométrie extension</td>
+    </tr>
+    <tr>
+      <td>profondeur_ext</td>
+      <td>8.4426</td>
+      <td>m</td>
+      <td>Profondeur extension</td>
+      <td>droite + a</td>
+      <td>Cellule 2 : droite_ext, a_ext</td>
+    </tr>
+    <tr>
+      <td>jonction</td>
+      <td>87.0734</td>
+      <td>m²</td>
+      <td>Interface non déperditive</td>
+      <td>largeur commune × hauteur commune × fraction</td>
+      <td>Cellule 2 : l, largeur_ext, h_ext, h_rdc, h_r1, jonction_fraction</td>
+    </tr>
+    <tr>
+      <td>V_exist</td>
+      <td>2942.0567</td>
+      <td>m³</td>
+      <td>Volume air chauffé existant</td>
+      <td>A_exist × ratio_surface_utile × h_libre</td>
+      <td>Cellule 2 : géométrie, ratio_surface_utile, h_libre</td>
+    </tr>
+    <tr>
+      <td>V_ext</td>
+      <td>412.2525</td>
+      <td>m³</td>
+      <td>Volume air chauffé extension</td>
+      <td>A_ext_total × ratio_surface_utile × h_libre</td>
+      <td>Cellule 2 : géométrie, ratio_surface_utile, h_libre</td>
+    </tr>
+  </tbody>
+</table></div></html>
